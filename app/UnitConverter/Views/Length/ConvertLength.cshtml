@@ -1,0 +1,27 @@
+@model UnitConverter.Models.ConvertLengthViewModel
+
+
+<form id="converter-form" class="converter-form">
+    <label for="length">Enter the length to convert</label>
+    <input type="number" id="length" name="Length">
+
+    <label for="from">Unit to Convert from</label>
+    <input type="text" id="from" name="From">
+
+    <label for="to">Unit to Convert to</label>
+    <input type="text" id="to" name="To">
+
+    <button type="submit">Convert</button>
+</form>
+
+@* 在點擊前Convert按鈕前先display:none *@
+<div class="result-container">
+    <span>Result of your calculation</span>
+    <div id="result"></div>
+    <button class="reset">Reset</button>
+</div>
+
+
+@section Scripts {
+    <script src="~/js/ConvertLength.js" asp-append-version="true"></script>
+}
